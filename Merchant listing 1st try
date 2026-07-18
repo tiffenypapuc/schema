@@ -1,0 +1,26 @@
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Product",
+  "name": "Wave Runner Dark Blue",
+  "title": "Wave Runner Dark Blue | TEXTILENE",
+  "id": "ACS002",
+  "color": "Blue",
+  "material": "TEXTILENE",
+  "item_group_id": "ACS",
+  "item_group_title": "Wave Runner",
+  "image": "https://miamicorp.com/CatalogImages/acs002_l.jpg",
+  "description": "Wave Runner - Dark Blue  Excellent for exterior use  For seating, umbrellas & patio furniture   Width: 54IN / 60 yards per roll  16.3 Oz. / Sq. Yd.  Mildew Resistant  Abrasion Resistant",
+  "url": "https://miamicorp.com/product/acs002",
+  "brand": {
+    "@type": "Brand",
+    "name": "TEXTILENE"
+  },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "USD",
+    "price": "27.66",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
